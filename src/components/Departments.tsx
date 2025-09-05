@@ -38,7 +38,7 @@ const departments = [
     icon: Video,
     color: "from-blue-500 to-blue-600",
     hoverColor: "hover:from-blue-600 hover:to-blue-700",
-    link: "",
+    link: "https://wmci-media-dept.netlify.app/",
   },
 ];
 
